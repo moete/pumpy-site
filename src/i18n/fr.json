@@ -1,0 +1,162 @@
+{
+  "lang": "fr",
+  "otherLang": "English",
+  "otherLangShort": "EN",
+  "meta": {
+    "homeTitle": "Pumpy : le carnet de muscu pour iPhone",
+    "homeDescription": "Notez une série d'un toucher, ou dites-la. Suivez votre routine, voyez chaque muscle travaillé et regardez vos charges monter. Sans compte : tout reste sur votre iPhone.",
+    "supportTitle": "Aide · Pumpy",
+    "supportDescription": "Aide pour Pumpy : installer la bêta, la saisie à la voix, les unités, exporter et supprimer vos données.",
+    "privacyTitle": "Politique de confidentialité · Pumpy",
+    "privacyDescription": "Pumpy n'a ni compte ni serveur : votre carnet d'entraînement reste sur votre iPhone.",
+    "notFoundTitle": "Page introuvable · Pumpy"
+  },
+  "nav": {
+    "home": "Accueil",
+    "features": "Fonctions",
+    "statistics": "Statistiques",
+    "support": "Aide",
+    "beta": "Rejoindre la bêta",
+    "menu": "Menu principal",
+    "skip": "Aller au contenu"
+  },
+  "footer": {
+    "support": "Aide",
+    "privacy": "Confidentialité",
+    "rights": "© {year} {owner}"
+  },
+  "home": {
+    "eyebrow": "Lift with heart",
+    "title": "Votre carnet de muscu. Rien de plus.",
+    "lead": "Notez une série d'un toucher, ou dites-la simplement. Suivez votre routine et regardez vos charges monter. Sans compte : tout reste sur votre iPhone.",
+    "cta": "Rejoindre la bêta sur TestFlight",
+    "ctaNote": "Gratuit · iPhone · français et anglais",
+    "heroAlt": "Pumpy pendant une séance : deux séries faites, les chiffres de la dernière séance, le minuteur de repos et le bouton voix",
+    "galleryTitle": "Pensé pour la salle",
+    "galleryLead": "De grandes zones à toucher, les chiffres de la dernière séance déjà remplis et un minuteur de repos qui part tout seul. Les mains prises ? Dites la série à voix haute.",
+    "gallery": [
+      {
+        "shot": "workout",
+        "title": "Suivez votre routine",
+        "text": "La prochaine séance est prête : un toucher pour commencer. Fourchettes de reps, RPE ou RIR, % du 1RM.",
+        "alt": "Onglet Séance : la prochaine séance est Upper B, avec ses exercices et un bouton Démarrer"
+      },
+      {
+        "shot": "history",
+        "title": "Chaque séance d'un coup d'œil",
+        "text": "Votre calendrier d'entraînement, vos totaux de la semaine et les records de chaque séance.",
+        "alt": "Historique : calendrier, stats de la semaine et séances passées avec leurs records"
+      },
+      {
+        "shot": "records",
+        "title": "Vos meilleures perfs, gardées pour vous",
+        "text": "Charges max, meilleur e1RM et records par nombre de reps, repérés pendant la séance.",
+        "alt": "Records : derniers records et meilleur 1RM estimé de chaque exercice"
+      }
+    ],
+    "statsEyebrow": "Statistiques",
+    "statsTitle": "Voyez chaque muscle travaillé.",
+    "statsText": "Séances, séries et volume sur 7 jours, 30 jours ou 3 mois, et les muscles travaillés sur un corps en 3D. Repérez ce que vous avez sauté avant que ça se voie.",
+    "statsAlt": "Statistiques : séances, séries et volume, et les muscles travaillés sur un corps en 3D",
+    "privacyTitle": "Votre carnet reste à vous.",
+    "privacyText": "Ni compte ni serveur. Vos séances restent sur votre iPhone. Ça marche hors ligne, et vous pouvez exporter en PDF ou CSV quand vous voulez.",
+    "privacyCta": "Rejoindre la bêta"
+  },
+  "support": {
+    "eyebrow": "Aide",
+    "title": "Comment pouvons-nous aider ?",
+    "faq": [
+      {
+        "q": "Comment installer la bêta ?",
+        "a": "Ouvrez le lien TestFlight sur votre iPhone, installez l'app TestFlight d'Apple si on vous le demande, puis touchez Accepter et Installer. Les nouvelles versions arrivent via TestFlight."
+      },
+      {
+        "q": "Faut-il un compte ?",
+        "a": "Non. Pumpy n'a ni compte ni serveur. Ouvrez l'app et notez."
+      },
+      {
+        "q": "Comment marche la saisie à la voix ?",
+        "a": "Pendant une séance, touchez le micro et dites la série, par exemple « développé couché, 92,5 kilos, 5 reps ». Votre iPhone la transforme en texte sur l'appareil, en français ou en anglais. La voix est en bêta : vérifiez la série avant de la valider."
+      },
+      {
+        "q": "Puis-je utiliser des livres, ou le RIR au lieu du RPE ?",
+        "a": "Oui. Ouvrez les Réglages (la roue dentée du Profil) pour passer des kg aux lb et du RPE au RIR. Pumpy convertit les chiffres pour vous."
+      },
+      {
+        "q": "Comment sauvegarder ou exporter mes séances ?",
+        "a": "Profil › Exporter enregistre votre historique en PDF ou en CSV, à envoyer où vous voulez. La sauvegarde iCloud de votre iPhone inclut aussi les données de Pumpy."
+      },
+      {
+        "q": "Ça marche hors ligne ?",
+        "a": "Oui. Tout tourne sur votre iPhone : une salle sans réseau ne change rien."
+      },
+      {
+        "q": "Comment supprimer mes données ?",
+        "a": "Supprimez l'app : cela efface tout ce qu'elle a enregistré. Exportez d'abord votre historique si vous voulez le garder."
+      },
+      {
+        "q": "Y a-t-il une app Apple Watch ?",
+        "a": "Pas encore. L'alerte de fin de repos arrive déjà sur votre montre quand l'iPhone est verrouillé."
+      }
+    ],
+    "stuckTitle": "Toujours bloqué ?",
+    "stuckText": "Écrivez-nous. Une capture et une phrase sur ce qui s'est passé aident beaucoup.",
+    "betaTip": "Testeurs de la bêta : faites une capture dans l'app, TestFlight vous laisse l'envoyer avec un commentaire."
+  },
+  "privacy": {
+    "eyebrow": "Confidentialité",
+    "title": "Votre carnet reste sur votre iPhone.",
+    "updated": "Dernière mise à jour : {date}",
+    "shortTitle": "En bref",
+    "short": "Ni compte, ni serveur, ni pub, ni suivi. Vos séances ne quittent jamais votre iPhone, sauf si vous les exportez. Seuls des rapports de plantage anonymes sont envoyés.",
+    "intro": "Pumpy est un carnet d'entraînement pour la musculation, édité par {owner} (« nous »).",
+    "contact": "Contact",
+    "sections": [
+      {
+        "title": "Ce qui reste sur votre iPhone",
+        "text": "Tout ce que vous saisissez dans Pumpy (routines, séances, séries, charges, notes, 1RM et réglages) est enregistré uniquement sur votre iPhone. Pumpy n'a ni compte ni serveur, et nous ne recevons jamais vos données d'entraînement. La sauvegarde iCloud de votre iPhone peut les inclure, selon les conditions d'Apple."
+      },
+      {
+        "title": "Saisie à la voix",
+        "text": "Quand vous touchez le micro, votre iPhone transforme ce que vous dites en texte grâce à la reconnaissance vocale d'Apple sur l'appareil. Le son et le texte restent sur votre iPhone : Pumpy exige la reconnaissance sur l'appareil, et rien n'est envoyé, ni à nous ni aux serveurs d'Apple. Le micro n'est utilisé qu'entre votre toucher et le suivant (15 secondes au plus). Pumpy garde sur votre iPhone un journal de vos essais à la voix (ce qui a été entendu et ce qui a été noté) ; il n'en sort que si vous le partagez depuis le Profil."
+      },
+      {
+        "title": "Ce que vous choisissez de partager",
+        "text": "Quand vous exportez un fichier PDF ou CSV, il va seulement là où vous l'envoyez depuis la feuille de partage d'iOS."
+      },
+      {
+        "title": "Apple Santé",
+        "text": "Si vous l'activez, Pumpy enregistre chaque séance terminée dans Apple Santé comme « Entraînement de force », et lit votre dernier poids de corps pour le remplir à la fin d'une séance. Tout se passe sur votre iPhone, via l'app Santé d'Apple, avec votre autorisation, que vous pouvez changer à tout moment dans Réglages › Santé. Nous ne recevons jamais vos données Santé, ne les utilisons jamais pour de la publicité et ne les partageons jamais."
+      },
+      {
+        "title": "Rapports de plantage",
+        "text": "Pumpy utilise Sentry, un service qui nous aide à trouver et corriger les plantages. Au démarrage, l'app envoie un court rapport de session (si la session précédente a planté, le modèle d'iPhone et les versions d'iOS et de l'app). En cas de plantage, elle envoie aussi l'erreur et l'endroit du code où elle s'est produite. Ces rapports ne contiennent aucune donnée d'entraînement, aucune capture d'écran, rien de ce que vous avez tapé ou touché, et rien qui vous identifie. Sentry les supprime au bout d'un temps limité."
+      },
+      {
+        "title": "Ce que nous ne faisons pas",
+        "text": "Pas de publicité, pas de suivi entre apps ou sites, pas de mesure d'audience, pas de vente ni de partage de données."
+      },
+      {
+        "title": "Ce site",
+        "text": "Ce site ne dépose aucun cookie et n'utilise ni traceur ni mesure d'audience."
+      },
+      {
+        "title": "Enfants",
+        "text": "Pumpy ne s'adresse pas aux enfants de moins de 13 ans."
+      },
+      {
+        "title": "Supprimer vos données",
+        "text": "Supprimez l'app pour effacer tout ce qu'elle a enregistré. Vous pouvez d'abord exporter votre historique en CSV."
+      },
+      {
+        "title": "Modifications",
+        "text": "Si cette politique change, la nouvelle version sera publiée ici avec une nouvelle date."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page a sauté la séance jambes.",
+    "text": "Elle n'existe pas, ou elle a changé d'adresse.",
+    "back": "Retour à l'accueil"
+  }
+}

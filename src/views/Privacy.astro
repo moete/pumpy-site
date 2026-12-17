@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import { fill, t, type Locale } from '../i18n';
+import { CONTACT_EMAIL, OWNER_NAME, PRIVACY_UPDATED } from '../site';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const s = t(locale);
+const p = s.privacy;
+const date = new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : 'fr-FR', { dateStyle: 'long' }).format(
+  new Date(`${PRIVACY_UPDATED}T12:00:00Z`),
+);
+---
+
+<Base locale={locale} page="privacy" title={s.meta.privacyTitle} description={s.meta.privacyDescription}>
+  <article class="wrap column">
+    <header class="intro">
+      <p class="eyebrow">{p.eyebrow}</p>
+      <h1>{p.title}</h1>
+      <p class="date">{fill(p.updated, { date })}</p>
+    </header>
+    <div class="short">
+      <p>
+        <strong>{p.shortTitle}</strong>
+      </p>
+      <p>{p.short}</p>
+    </div>
+    <p class="body">{fill(p.intro, { owner: OWNER_NAME })}</p>
+    {p.sections.map((section) => (
+      <section>
+        <h2>{section.title}</h2>
+        <p class="body">{section.text}</p>
+      </section>
+    ))}
+    <section>
+      <h2>{p.contact}</h2>
+      <p class="body">
+        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .column {
+    max-width: 760px;
+    padding-block: 48px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .intro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  .date {
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .short {
+    background: var(--peach);
+    border-radius: 24px;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  h2 {
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 800;
+  }
+  .body {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #3d3531;
+  }
+</style>

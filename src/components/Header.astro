@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/pump-logo.svg';
+import { otherLocale, pathTo, t, type Locale, type Page } from '../i18n';
+import { TESTFLIGHT_URL } from '../site';
+
+interface Props {
+  locale: Locale;
+  page: Page | null;
+}
+const { locale, page } = Astro.props;
+const s = t(locale);
+const other = otherLocale(locale);
+---
+
+<header class="header wrap">
+  <a class="brand" href={pathTo('home', locale)}>
+    <Image src={logo} alt="" width={36} height={36} />
+    <span>Pumpy</span>
+  </a>
+  <nav aria-label={s.nav.menu}>
+    <a class="nav-link hide-sm" href={pathTo('support', locale)}>
+      {s.nav.support}
+    </a>
+    <a class="nav-link" href={pathTo(page ?? 'home', other)} hreflang={other} lang={other}>
+      <span aria-hidden="true">{s.otherLangShort}</span>
+      <span class="sr-only">{s.otherLang}</span>
+    </a>
+    <a class="pill pill-ink" href={TESTFLIGHT_URL}>
+      {s.nav.beta}
+    </a>
+  </nav>
+</header>

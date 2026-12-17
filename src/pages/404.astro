@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { pathTo, t } from '../i18n';
+
+const en = t('en').notFound;
+const fr = t('fr').notFound;
+---
+
+<Base locale="en" page={null} title={t('en').meta.notFoundTitle} description={en.text}>
+  <div class="wrap box">
+    <h1>{en.title}</h1>
+    <p>
+      {en.text} <a href={pathTo('home', 'en')}>{en.back}</a>
+    </p>
+    <p lang="fr">
+      {fr.text} <a href={pathTo('home', 'fr')}>{fr.back}</a>
+    </p>
+  </div>
+</Base>
+
+<style>
+  .box {
+    padding-block: 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 18px;
+  }
+  h1 {
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+</style>

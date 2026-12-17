@@ -1,0 +1,103 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import flex from '../assets/brand/pump-flex.svg';
+import { t, type Locale } from '../i18n';
+import { CONTACT_EMAIL } from '../site';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const s = t(locale);
+const p = s.support;
+---
+
+<Base locale={locale} page="support" title={s.meta.supportTitle} description={s.meta.supportDescription}>
+  <div class="wrap layout">
+    <div class="faq">
+      <p class="eyebrow">{p.eyebrow}</p>
+      <h1 class="title">{p.title}</h1>
+      <div class="list">
+        {p.faq.map((item) => (
+          <details>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+    <aside>
+      <Image src={flex} alt="" width={84} height={78} />
+      <h2>{p.stuckTitle}</h2>
+      <p class="text">{p.stuckText}</p>
+      <a class="pill pill-ink" href={`mailto:${CONTACT_EMAIL}`}>
+        {CONTACT_EMAIL}
+      </a>
+      <p class="tip">{p.betaTip}</p>
+    </aside>
+  </div>
+</Base>
+
+<style>
+  .layout {
+    padding-block: 48px 96px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 56px;
+    align-items: flex-start;
+  }
+  .faq {
+    flex: 999 1 560px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .title {
+    margin-bottom: 24px;
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  .list {
+    border-top: 1px solid var(--line);
+  }
+  details {
+    border-bottom: 1px solid var(--line);
+    padding-block: 20px;
+  }
+  summary {
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 700;
+    min-height: 28px;
+  }
+  details p {
+    margin-top: 12px;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--body);
+  }
+  aside {
+    flex: 1 1 300px;
+    background: var(--peach);
+    border-radius: 28px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  aside h2 {
+    font-size: 26px;
+    line-height: 1.15;
+    font-weight: 800;
+  }
+  .tip {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+</style>

@@ -1,0 +1,162 @@
+{
+  "lang": "en",
+  "otherLang": "Français",
+  "otherLangShort": "FR",
+  "meta": {
+    "homeTitle": "Pumpy: the lifting log for iPhone",
+    "homeDescription": "Log a set in one tap, or just say it. Follow your routine, see every muscle you hit and watch your lifts climb. No account: everything stays on your iPhone.",
+    "supportTitle": "Support · Pumpy",
+    "supportDescription": "Help with Pumpy: installing the beta, voice logging, units, exporting and deleting your data.",
+    "privacyTitle": "Privacy policy · Pumpy",
+    "privacyDescription": "Pumpy has no account and no server: your training log stays on your iPhone.",
+    "notFoundTitle": "Page not found · Pumpy"
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "statistics": "Statistics",
+    "support": "Support",
+    "beta": "Join the beta",
+    "menu": "Main menu",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "support": "Support",
+    "privacy": "Privacy policy",
+    "rights": "© {year} {owner}"
+  },
+  "home": {
+    "eyebrow": "Lift with heart",
+    "title": "Your training log. Nothing in the way.",
+    "lead": "Log a set in one tap, or just say it. Follow your routine and watch your lifts climb. No account: everything stays on your iPhone.",
+    "cta": "Join the beta on TestFlight",
+    "ctaNote": "Free · iPhone · English & French",
+    "heroAlt": "Pumpy during a workout: two sets done, last session's numbers, the rest timer and the voice button",
+    "galleryTitle": "Made for the gym floor",
+    "galleryLead": "Big targets, last session's numbers already filled in, and a rest timer that starts by itself. Hands full? Say the set out loud.",
+    "gallery": [
+      {
+        "shot": "workout",
+        "title": "Follow your routine",
+        "text": "Next session is ready: one tap to start. Rep ranges, RPE or RIR targets, % of 1RM.",
+        "alt": "Workout tab: next up is Upper B, with its exercises and a Start button"
+      },
+      {
+        "shot": "history",
+        "title": "Every session at a glance",
+        "text": "Your training calendar, weekly totals and the records you set in each workout.",
+        "alt": "History: calendar, weekly stats and past workouts with their records"
+      },
+      {
+        "shot": "records",
+        "title": "Your best lifts, kept for you",
+        "text": "Heaviest sets, best e1RM and rep records, spotted as you lift.",
+        "alt": "Records: latest records and the best estimated 1RM for each exercise"
+      }
+    ],
+    "statsEyebrow": "Statistics",
+    "statsTitle": "See every muscle you hit.",
+    "statsText": "Workouts, sets and volume for 7 days, 30 days or 3 months, and the muscles you trained on a 3D body. Spot what you skipped before it shows.",
+    "statsAlt": "Statistics: workouts, sets and volume, and the muscles trained on a 3D body",
+    "privacyTitle": "Your log stays yours.",
+    "privacyText": "No account and no server. Your workouts stay on your iPhone. It works offline, and you can export to PDF or CSV whenever you want.",
+    "privacyCta": "Join the beta"
+  },
+  "support": {
+    "eyebrow": "Support",
+    "title": "How can we help?",
+    "faq": [
+      {
+        "q": "How do I install the beta?",
+        "a": "Open the TestFlight link on your iPhone, install Apple's TestFlight app if asked, then tap Accept and Install. New versions arrive through TestFlight."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No. Pumpy has no account and no server. Open it and start logging."
+      },
+      {
+        "q": "How does voice logging work?",
+        "a": "During a workout, tap the mic and say the set, for example \"bench press, 92.5 kilos, 5 reps\". Your iPhone turns it into text on the device, in English or French. Voice is in beta: check the set before you confirm it."
+      },
+      {
+        "q": "Can I use pounds, or RIR instead of RPE?",
+        "a": "Yes. Open Settings (the gear on Profile) to switch between kg and lb and between RPE and RIR. Pumpy converts the numbers for you."
+      },
+      {
+        "q": "How do I back up or export my workouts?",
+        "a": "Profile › Export saves your history as a PDF or a CSV file, to send wherever you want. Your iPhone's iCloud backup also includes Pumpy's data."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "Yes. Everything runs on your iPhone, so a gym with no signal changes nothing."
+      },
+      {
+        "q": "How do I delete my data?",
+        "a": "Delete the app: that removes everything it stored. Export your history first if you want to keep it."
+      },
+      {
+        "q": "Is there an Apple Watch app?",
+        "a": "Not yet. The rest-over alert already reaches your watch when your iPhone is locked."
+      }
+    ],
+    "stuckTitle": "Still stuck?",
+    "stuckText": "Write to us. A screenshot and one line on what happened helps a lot.",
+    "betaTip": "Beta testers: take a screenshot in the app and TestFlight lets you send it with a comment."
+  },
+  "privacy": {
+    "eyebrow": "Privacy policy",
+    "title": "Your log stays on your iPhone.",
+    "updated": "Last updated: {date}",
+    "shortTitle": "In short",
+    "short": "No account, no server, no ads, no tracking. Your workouts never leave your iPhone unless you export them. Only anonymous crash reports are sent.",
+    "intro": "Pumpy is a training log for lifters. It is made by {owner} (\"we\").",
+    "contact": "Contact",
+    "sections": [
+      {
+        "title": "What stays on your iPhone",
+        "text": "Everything you enter in Pumpy (routines, workouts, sets, weights, notes, 1RMs and settings) is stored only on your iPhone. Pumpy has no account and no server, and we never receive your training data. Your iPhone's own iCloud backup may include it, under Apple's terms."
+      },
+      {
+        "title": "Voice logging",
+        "text": "When you tap the mic, your iPhone turns what you say into text using Apple's on-device speech recognition. The audio and the text stay on your iPhone: Pumpy requires on-device recognition, and nothing is sent to us or to Apple's servers. The microphone is used only from your tap until you tap again (at most 15 seconds). Pumpy keeps a log of your voice attempts (what was heard and what was logged) on your iPhone; it leaves only if you share it from Profile."
+      },
+      {
+        "title": "What you choose to share",
+        "text": "When you export a PDF or CSV file, it goes only where you send it from the iOS share sheet."
+      },
+      {
+        "title": "Apple Health",
+        "text": "If you turn it on, Pumpy saves each finished workout to Apple Health as Strength Training, and reads your latest body weight to fill it in when you finish a workout. This happens on your iPhone, through Apple's Health app, with your permission, which you can change at any time in Settings › Health. We never receive Health data, never use it for advertising, and never share it."
+      },
+      {
+        "title": "Crash reports",
+        "text": "Pumpy uses Sentry, a service that helps us find and fix crashes. When the app starts, it sends a short session report (whether the previous session crashed, your iPhone model, and the iOS and app versions). If it crashes, it also sends the error and where in the code it happened. These reports contain no training data, no screenshots, nothing you typed or tapped, and nothing that identifies you. Sentry deletes them after a limited time."
+      },
+      {
+        "title": "What we don't do",
+        "text": "No advertising, no tracking across apps or websites, no analytics, no selling or sharing of data."
+      },
+      {
+        "title": "This website",
+        "text": "This site sets no cookies and runs no trackers or analytics."
+      },
+      {
+        "title": "Children",
+        "text": "Pumpy is not directed at children under 13."
+      },
+      {
+        "title": "Deleting your data",
+        "text": "Delete the app to delete everything it stored. You can export your history as CSV first."
+      },
+      {
+        "title": "Changes",
+        "text": "If this policy changes, the new version will be posted here with a new date."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This page skipped leg day.",
+    "text": "It doesn't exist, or it moved.",
+    "back": "Back to the home page"
+  }
+}
