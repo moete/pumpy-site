@@ -22,8 +22,9 @@ npm run ci         # astro check + Prettier + build + link check (run before eve
 
 The site is the Worker **`pumpy-site`**, connected to this repo (Workers & Pages → Import a repository). On every push to `main`, Cloudflare runs `npm run build`, then `npx wrangler deploy`, which uploads `dist/` as static assets (`wrangler.jsonc`). Pull requests get a preview link. `dist/404.html` is served for unknown pages.
 
-- Free address: `https://pumpy-site.<account-subdomain>.workers.dev` (shown on the Worker's page). It must match `SITE_URL` in `src/site.ts`.
-- Later, with a bought domain: Worker → Settings → Domains & Routes → add it (HTTPS is automatic), then update `SITE_URL`.
+- Domain: **https://heypumpy.com**, a custom domain on the Worker (Settings → Domains & Routes); `www.heypumpy.com` too. It must match `SITE_URL` in `src/site.ts`.
+- Free address, still working: `https://pumpy-site.moetez-bkr.workers.dev`.
+- Email: `support@heypumpy.com` (Google). Its MX and TXT records must stay in the domain's DNS.
 
 ## Launch day (App Store)
 
