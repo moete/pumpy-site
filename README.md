@@ -18,18 +18,12 @@ npm run ci         # astro check + Prettier + build + link check (run before eve
 - The privacy text follows `docs/app-store/privacy-policy.md` in the app repo (`moete/logbook`): change both together, and update `PRIVACY_UPDATED`.
 - Brand: `docs/brand.md` in the app repo. Orange text on light backgrounds is `#A84E1C` (contrast AA).
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers)
 
-One-time, by the owner:
+The site is the Worker **`pumpy-site`**, connected to this repo (Workers & Pages → Import a repository). On every push to `main`, Cloudflare runs `npm run build`, then `npx wrangler deploy`, which uploads `dist/` as static assets (`wrangler.jsonc`). Pull requests get a preview link. `dist/404.html` is served for unknown pages.
 
-1. Create a free Cloudflare account.
-2. Workers & Pages → Create → **Pages** → Connect to Git → `moete/pumpy-site` (allow the Cloudflare GitHub app on this repo only).
-3. Project name **`pumpy`** (the free address becomes `https://pumpy.pages.dev`). Framework preset: Astro. Build command `npm run build`, output directory `dist`, production branch `main`.
-4. If `pumpy` is taken, Cloudflare picks another name: put the address it shows in `SITE_URL` (`src/site.ts`).
-
-After that, every push to `main` deploys, and every pull request gets a preview link. `dist/404.html` is served for unknown pages.
-
-Later, with a bought domain: Pages project → Custom domains → add it (HTTPS is automatic), then update `SITE_URL`.
+- Free address: `https://pumpy-site.<account-subdomain>.workers.dev` (shown on the Worker's page). It must match `SITE_URL` in `src/site.ts`.
+- Later, with a bought domain: Worker → Settings → Domains & Routes → add it (HTTPS is automatic), then update `SITE_URL`.
 
 ## Launch day (App Store)
 

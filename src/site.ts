@@ -2,8 +2,8 @@
  * Site-wide facts. The three marked TODO are the owner's to give before the site goes live
  * (they appear on the Support and Privacy pages, which App Store review reads).
  */
-// Cloudflare Pages' free address (project "pumpy"). Swap for a bought domain later.
-export const SITE_URL = 'https://pumpy.pages.dev';
+// TODO(owner): the Worker's address, https://pumpy-site.<account-subdomain>.workers.dev (a bought domain later).
+export const SITE_URL = 'https://pumpy-site.workers.dev';
 // TODO(owner): public support address
 export const CONTACT_EMAIL = '[CONTACT EMAIL]';
 // TODO(owner): name shown as "made by" and in the © line
