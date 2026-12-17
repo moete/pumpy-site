@@ -1,0 +1,244 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import press from '../assets/brand/pump-press.svg';
+import { t, type Locale } from '../i18n';
+import { screen, type Shot } from '../screens';
+import { TESTFLIGHT_URL } from '../site';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const s = t(locale);
+const h = s.home;
+const sizes = '(max-width: 600px) 80vw, 340px';
+---
+
+<Base locale={locale} page="home" title={s.meta.homeTitle} description={s.meta.homeDescription}>
+  <section slot="top" class="wrap hero">
+    <div class="hero-copy">
+      <p class="eyebrow">{h.eyebrow}</p>
+      <h1 class="h1">{h.title}</h1>
+      <p class="lead">{h.lead}</p>
+      <div class="cta-row">
+        <a class="pill pill-accent pill-lg" href={TESTFLIGHT_URL}>
+          {h.cta}
+        </a>
+        <span class="note">{h.ctaNote}</span>
+      </div>
+    </div>
+    <div class="hero-shot">
+      <Image
+        src={screen(locale, 'active')}
+        alt={h.heroAlt}
+        widths={[340, 680]}
+        sizes={sizes}
+        loading="eager"
+        fetchpriority="high"
+        class="shot hero-img"
+      />
+    </div>
+  </section>
+
+  <section id="features" class="gallery">
+    <div class="wrap">
+      <div class="center">
+        <h2 class="h2">{h.galleryTitle}</h2>
+        <p class="text narrow">{h.galleryLead}</p>
+      </div>
+      <div class="grid">
+        {h.gallery.map((item) => (
+          <figure>
+            <Image
+              src={screen(locale, item.shot as Shot)}
+              alt={item.alt}
+              widths={[280, 560]}
+              sizes="(max-width: 600px) 80vw, 280px"
+              class="shot"
+            />
+            <figcaption>
+              <strong>{item.title}</strong>
+              <span>{item.text}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="statistics" class="stats">
+    <div class="wrap split">
+      <div class="split-shot">
+        <Image
+          src={screen(locale, 'stats')}
+          alt={h.statsAlt}
+          widths={[300, 600]}
+          sizes="(max-width: 600px) 80vw, 300px"
+          class="shot"
+        />
+      </div>
+      <div class="split-copy">
+        <p class="eyebrow">{h.statsEyebrow}</p>
+        <h2 class="h2">{h.statsTitle}</h2>
+        <p class="text">{h.statsText}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap privacy">
+    <div class="privacy-card">
+      <Image src={press} alt="" width={110} height={134} />
+      <div class="privacy-copy">
+        <h2 class="h3">{h.privacyTitle}</h2>
+        <p class="text">{h.privacyText}</p>
+      </div>
+      <a class="pill pill-accent" href={TESTFLIGHT_URL}>
+        {h.privacyCta}
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    padding-block: 40px 88px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 56px;
+  }
+  .hero-copy {
+    flex: 1 1 440px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .hero-copy .lead {
+    max-width: 520px;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+  }
+  .note {
+    font-size: 15px;
+    color: var(--body);
+  }
+  .hero-shot {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+  }
+  .hero-img {
+    width: 340px;
+    border-radius: 40px;
+    box-shadow: 0 30px 60px rgba(17, 17, 17, 0.18);
+  }
+  .gallery .wrap {
+    padding-block: 88px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+  .center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  .narrow {
+    max-width: 580px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+  }
+  figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+  figure :global(img) {
+    width: 280px;
+    border-radius: 32px;
+  }
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 300px;
+  }
+  figcaption strong {
+    font-size: 21px;
+  }
+  figcaption span {
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--body);
+  }
+  .stats {
+    background: var(--grey);
+  }
+  .split {
+    padding-block: 88px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 56px;
+  }
+  .split-shot {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+  }
+  .split-shot :global(img) {
+    width: 300px;
+  }
+  .split-copy {
+    flex: 1 1 420px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .privacy {
+    padding-block: 88px;
+  }
+  .privacy-card {
+    background: var(--peach);
+    border-radius: 32px;
+    padding: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+  }
+  .privacy-copy {
+    flex: 1 1 380px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .h3 {
+    font-size: 36px;
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  @media (max-width: 600px) {
+    .privacy-card {
+      padding: 32px 24px;
+      gap: 24px;
+    }
+  }
+</style>

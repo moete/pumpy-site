@@ -1,0 +1,63 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { pathTo, t, type Locale, type Page } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  page: Page | null;
+  title: string;
+  description: string;
+}
+
+const { locale, page, title, description } = Astro.props;
+const s = t(locale);
+const site = Astro.site ?? new URL(Astro.url.origin);
+// The clean address (/fr, /support), not the built file's name.
+const canonical = page ? new URL(pathTo(page, locale), site) : null;
+const og = new URL('/og.png', site);
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {!page && <meta name="robots" content="noindex" />}
+    {page &&
+      (['en', 'fr'] as const).map((l) => (
+        <link rel="alternate" hreflang={l} href={new URL(pathTo(page, l), site)} />
+      ))}
+    {page && <link rel="alternate" hreflang="x-default" href={new URL(pathTo(page, 'en'), site)} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#FDF1EC" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pumpy" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={locale === 'en' ? 'en_US' : 'fr_FR'} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      {s.nav.skip}
+    </a>
+    <div class="top">
+      <Header locale={locale} page={page} />
+      <slot name="top" />
+    </div>
+    <main id="main">
+      <slot />
+    </main>
+    <Footer locale={locale} page={page} />
+  </body>
+</html>

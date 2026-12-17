@@ -1,0 +1,25 @@
+---
+import { fill, otherLocale, pathTo, t, type Locale, type Page } from '../i18n';
+import { OWNER_NAME } from '../site';
+
+interface Props {
+  locale: Locale;
+  page: Page | null;
+}
+const { locale, page } = Astro.props;
+const s = t(locale);
+const other = otherLocale(locale);
+---
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span>{fill(s.footer.rights, { year: new Date().getFullYear(), owner: OWNER_NAME })}</span>
+    <nav aria-label="Footer">
+      <a href={pathTo('support', locale)}>{s.footer.support}</a>
+      <a href={pathTo('privacy', locale)}>{s.footer.privacy}</a>
+      <a href={pathTo(page ?? 'home', other)} hreflang={other} lang={other}>
+        {s.otherLang}
+      </a>
+    </nav>
+  </div>
+</footer>
