@@ -121,6 +121,10 @@
         "text": "When you tap the mic, your iPhone turns what you say into text using Apple's on-device speech recognition. The audio and the text stay on your iPhone: Pumpy requires on-device recognition, and nothing is sent to us or to Apple's servers. The microphone is used only from your tap until you tap again (at most 15 seconds). Pumpy keeps a log of your voice attempts (what was heard and what was logged) on your iPhone; it leaves only if you share it from Profile."
       },
       {
+        "title": "Gyms and location",
+        "text": "If you allow it, Pumpy reads your iPhone's location while the app is open, to suggest the gym you are at and list gyms near you. The location itself is not stored. Gym searches and nearby gyms come from Apple Maps, like a search in the Maps app; we never receive them. The gyms you save (name, address and map position) stay on your iPhone with your workouts. A home gym has no address or position. You can turn location off at any time in Settings › Privacy › Location Services."
+      },
+      {
         "title": "What you choose to share",
         "text": "When you export a PDF or CSV file, it goes only where you send it from the iOS share sheet."
       },
