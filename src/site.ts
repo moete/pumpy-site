@@ -1,10 +1,10 @@
 /**
  * Site-wide facts. They appear on the Support and Privacy pages, which App Store review reads.
  */
-// The Worker's free address. Swap for a bought domain later (README, "Deploy").
-export const SITE_URL = 'https://pumpy-site.moetez-bkr.workers.dev';
-// TODO(owner): public support address
-export const CONTACT_EMAIL = '[CONTACT EMAIL]';
+// The site's domain (custom domain on the Cloudflare Worker).
+export const SITE_URL = 'https://heypumpy.com';
+// Public support address (App Store support and privacy contact).
+export const CONTACT_EMAIL = 'support@heypumpy.com';
 // Shown as "made by" on the privacy policy and in the © line.
 export const OWNER_NAME = 'Moetez Boubakri';
 // Date of the privacy policy's current text.
