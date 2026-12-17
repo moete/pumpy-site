@@ -121,6 +121,10 @@
         "text": "Quand vous touchez le micro, votre iPhone transforme ce que vous dites en texte grâce à la reconnaissance vocale d'Apple sur l'appareil. Le son et le texte restent sur votre iPhone : Pumpy exige la reconnaissance sur l'appareil, et rien n'est envoyé, ni à nous ni aux serveurs d'Apple. Le micro n'est utilisé qu'entre votre toucher et le suivant (15 secondes au plus). Pumpy garde sur votre iPhone un journal de vos essais à la voix (ce qui a été entendu et ce qui a été noté) ; il n'en sort que si vous le partagez depuis le Profil."
       },
       {
+        "title": "Salles et position",
+        "text": "Si vous l'autorisez, Pumpy lit la position de votre iPhone quand l'app est ouverte, pour proposer la salle où vous êtes et lister les salles proches. La position elle-même n'est pas enregistrée. La recherche de salles et les salles proches viennent de Plans d'Apple, comme une recherche dans l'app Plans ; nous ne les recevons jamais. Les salles que vous enregistrez (nom, adresse et position sur la carte) restent sur votre iPhone avec vos séances. Une salle à la maison n'a ni adresse ni position. Vous pouvez couper la position à tout moment dans Réglages › Confidentialité › Service de localisation."
+      },
+      {
         "title": "Ce que vous choisissez de partager",
         "text": "Quand vous exportez un fichier PDF ou CSV, il va seulement là où vous l'envoyez depuis la feuille de partage d'iOS."
       },
