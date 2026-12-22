@@ -2,7 +2,9 @@
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import press from '../assets/brand/pump-press.svg';
-import { t, type Locale } from '../i18n';
+import logo from '../assets/brand/pump-logo.svg';
+import body from '../assets/share/body-upper.webp';
+import { fill, t, type Locale } from '../i18n';
 import { screen, type Shot } from '../screens';
 import { TESTFLIGHT_URL } from '../site';
 
@@ -21,7 +23,13 @@ const sizes = '(max-width: 600px) 80vw, 340px';
       <p class="eyebrow">{h.eyebrow}</p>
       <h1 class="h1">{h.title}</h1>
       <p class="lead">{h.lead}</p>
+      <p class="launch">{h.launch}</p>
       <div class="cta-row">
+        {/*
+            App Store release: put the official "Download on the App Store" badge here, linking to
+            https://apps.apple.com/app/id${APP_STORE_ID} (src/site.ts), and drop the "launch" line
+            above. Keep or remove the TestFlight button below. See README › Launch day.
+          */}
         <a class="pill pill-accent pill-lg" href={TESTFLIGHT_URL}>
           {h.cta}
         </a>
@@ -67,6 +75,36 @@ const sizes = '(max-width: 600px) 80vw, 340px';
     </div>
   </section>
 
+  <section id="demos" class="wrap demos">
+    <div class="center">
+      <p class="eyebrow">{h.demosEyebrow}</p>
+      <h2 class="h2">{h.demosTitle}</h2>
+      <p class="text narrow">{h.demosText}</p>
+    </div>
+    <div class="demo-grid">
+      {h.demos.map((demo) => (
+        <figure class="demo">
+          <video
+            class="demo-video"
+            muted
+            loop
+            playsinline
+            disablepictureinpicture
+            preload="none"
+            poster={`/demos/${demo.file}.webp`}
+            width="720"
+            height="720"
+            aria-label={fill(h.demoAlt, { name: demo.name })}
+            data-demo
+          >
+            <source src={`/demos/${demo.file}.mp4`} type="video/mp4" />
+          </video>
+          <figcaption>{demo.name}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+
   <section id="statistics" class="stats">
     <div class="wrap split">
       <div class="split-shot">
@@ -86,6 +124,44 @@ const sizes = '(max-width: 600px) 80vw, 340px';
     </div>
   </section>
 
+  <section id="features-all" class="wrap features">
+    <div class="center">
+      <h2 class="h2">{h.featuresTitle}</h2>
+      <p class="text narrow">{h.featuresLead}</p>
+    </div>
+    <ul class="feature-list">
+      {h.features.map((f) => (
+        <li>
+          <h3>{f.title}</h3>
+          <p>{f.text}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="share" class="share">
+    <div class="wrap split">
+      <div class="split-copy">
+        <p class="eyebrow">{h.shareEyebrow}</p>
+        <h2 class="h2">{h.shareTitle}</h2>
+        <p class="text">{h.shareText}</p>
+      </div>
+      <div class="share-shot">
+        <div class="story">
+          <Image src={body} alt={h.shareAlt} widths={[260, 520]} sizes="260px" class="story-body" />
+          <div class="story-text" aria-hidden="true">
+            <strong>{h.shareCardTitle}</strong>
+            <span>{h.shareCardStats}</span>
+          </div>
+          <div class="story-brand" aria-hidden="true">
+            <Image src={logo} alt="" width={22} height={22} />
+            <span>pumpy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="wrap privacy">
     <div class="privacy-card">
       <Image src={press} alt="" width={110} height={134} />
@@ -100,7 +176,133 @@ const sizes = '(max-width: 600px) 80vw, 340px';
   </section>
 </Base>
 
+<script>
+  // 3D demos: load and play a loop only while it is on screen, and never when the visitor asks
+  // for reduced motion (they get the still poster and native controls instead).
+  const videos = document.querySelectorAll<HTMLVideoElement>('video[data-demo]');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still || !('IntersectionObserver' in window)) {
+    videos.forEach((video) => (video.controls = true));
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const video = entry.target as HTMLVideoElement;
+          if (entry.isIntersecting) video.play().catch(() => (video.controls = true));
+          else video.pause();
+        }
+      },
+      { rootMargin: '200px 0px' },
+    );
+    videos.forEach((video) => observer.observe(video));
+  }
+</script>
+
 <style>
+  .launch {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .demos {
+    padding-block: 0 88px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+  .demo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+  .demo {
+    gap: 12px;
+  }
+  .demo-video {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1;
+    background: #fff;
+    border-radius: 28px;
+    border: 1px solid var(--line);
+  }
+  .demo figcaption {
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .features {
+    padding-block: 88px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+  .feature-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px 40px;
+  }
+  .feature-list h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    line-height: 1.25;
+  }
+  .feature-list p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--body);
+  }
+  .share {
+    background: var(--peach);
+  }
+  .share-shot {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+  }
+  .story {
+    position: relative;
+    width: 260px;
+    aspect-ratio: 9 / 16;
+    border-radius: 32px;
+    background: var(--ink);
+    color: #fff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 24px;
+    box-shadow: 0 30px 60px rgba(17, 17, 17, 0.18);
+  }
+  .story :global(.story-body) {
+    width: 100%;
+  }
+  .story-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .story-text strong {
+    font-size: 22px;
+  }
+  .story-text span {
+    font-size: 15px;
+    color: #f2d9cc;
+  }
+  .story-brand {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 800;
+    font-size: 15px;
+  }
   .hero {
     padding-block: 40px 88px;
     display: flex;

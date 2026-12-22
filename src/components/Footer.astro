@@ -1,6 +1,6 @@
 ---
 import { fill, otherLocale, pathTo, t, type Locale, type Page } from '../i18n';
-import { OWNER_NAME } from '../site';
+import { INSTAGRAM_URL, OWNER_NAME } from '../site';
 
 interface Props {
   locale: Locale;
@@ -17,6 +17,9 @@ const other = otherLocale(locale);
     <nav aria-label="Footer">
       <a href={pathTo('support', locale)}>{s.footer.support}</a>
       <a href={pathTo('privacy', locale)}>{s.footer.privacy}</a>
+      <a href={INSTAGRAM_URL} rel="me noopener">
+        {s.footer.instagram}
+      </a>
       <a href={pathTo(page ?? 'home', other)} hreflang={other} lang={other}>
         {s.otherLang}
       </a>

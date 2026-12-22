@@ -4,9 +4,9 @@
   "otherLangShort": "EN",
   "meta": {
     "homeTitle": "Pumpy : le carnet de muscu pour iPhone",
-    "homeDescription": "Notez une série d'un toucher, ou dites-la. Suivez votre routine, voyez chaque muscle travaillé et regardez vos charges monter. Sans compte : tout reste sur votre iPhone.",
+    "homeDescription": "Le carnet de muscu pour celles et ceux qui suivent le programme d'un coach. Notez une série d'un toucher, voyez chaque exercice en 3D et regardez vos charges monter. Gratuit, hors ligne, sans compte.",
     "supportTitle": "Aide · Pumpy",
-    "supportDescription": "Aide pour Pumpy : installer la bêta, la saisie à la voix, les unités, exporter et supprimer vos données.",
+    "supportDescription": "Aide pour Pumpy : l'obtenir, importer depuis Hevy ou Strong, les unités, exporter pour votre coach et supprimer vos données.",
     "privacyTitle": "Politique de confidentialité · Pumpy",
     "privacyDescription": "Pumpy n'a ni compte ni serveur : votre carnet d'entraînement reste sur votre iPhone.",
     "notFoundTitle": "Page introuvable · Pumpy"
@@ -18,22 +18,24 @@
     "support": "Aide",
     "beta": "Rejoindre la bêta",
     "menu": "Menu principal",
-    "skip": "Aller au contenu"
+    "skip": "Aller au contenu",
+    "instagram": "Pumpy sur Instagram"
   },
   "footer": {
     "support": "Aide",
     "privacy": "Confidentialité",
-    "rights": "© {year} {owner}"
+    "rights": "© {year} {owner}",
+    "instagram": "Instagram"
   },
   "home": {
     "eyebrow": "Lift with heart",
     "title": "Votre carnet de muscu. Rien de plus.",
-    "lead": "Notez une série d'un toucher, ou dites-la simplement. Suivez votre routine et regardez vos charges monter. Sans compte : tout reste sur votre iPhone.",
+    "lead": "Suivez la routine de votre coach, notez chaque série d'un toucher et regardez vos charges monter. Gratuit, hors ligne, sans compte : tout reste sur votre iPhone.",
     "cta": "Rejoindre la bêta sur TestFlight",
     "ctaNote": "Gratuit · iPhone · français et anglais",
-    "heroAlt": "Pumpy pendant une séance : deux séries faites, les chiffres de la dernière séance, le minuteur de repos et le bouton voix",
+    "heroAlt": "Pumpy pendant une séance : deux échauffements et la première série faits, les chiffres de la dernière séance, un nouveau record et le minuteur de repos",
     "galleryTitle": "Pensé pour la salle",
-    "galleryLead": "De grandes zones à toucher, les chiffres de la dernière séance déjà remplis et un minuteur de repos qui part tout seul. Les mains prises ? Dites la série à voix haute.",
+    "galleryLead": "De grandes zones à toucher, les chiffres de la dernière séance déjà remplis et un minuteur de repos qui part tout seul. Échauffements et séries dégressives sont indiqués.",
     "gallery": [
       {
         "shot": "workout",
@@ -54,18 +56,91 @@
         "alt": "Records : derniers records et meilleur 1RM estimé de chaque exercice"
       }
     ],
+    "demosEyebrow": "Démos 3D",
+    "demosTitle": "Voyez chaque exercice, et les muscles qu'il travaille.",
+    "demosText": "Chaque exercice intégré a sa démo 3D, avec les muscles travaillés en orange. Tournez-la pour voir chaque côté, et lisez les étapes et les conseils.",
+    "demos": [
+      {
+        "file": "barbell_back_squat",
+        "name": "Squat barre"
+      },
+      {
+        "file": "barbell_bench_press",
+        "name": "Développé couché"
+      },
+      {
+        "file": "barbell_deadlift",
+        "name": "Soulevé de terre"
+      },
+      {
+        "file": "cable_bayesian_curl",
+        "name": "Curl bayésien"
+      }
+    ],
+    "demoAlt": "Démo 3D : {name}, avec les muscles travaillés en orange",
     "statsEyebrow": "Statistiques",
     "statsTitle": "Voyez chaque muscle travaillé.",
-    "statsText": "Séances, séries et volume sur 7 jours, 30 jours ou 3 mois, et les muscles travaillés sur un corps en 3D. Repérez ce que vous avez sauté avant que ça se voie.",
+    "statsText": "Séances, séries et volume sur 7 jours, 30 jours ou 3 mois, et votre semaine sur une carte du corps en 3D : les muscles travaillés, plus vifs avec plus de séries.",
     "statsAlt": "Statistiques : séances, séries et volume, et les muscles travaillés sur un corps en 3D",
+    "featuresTitle": "Tout ce qu'il faut quand on suit un coach",
+    "featuresLead": "Le tout gratuit, hors ligne, en français et en anglais.",
+    "features": [
+      {
+        "title": "Le programme de votre coach",
+        "text": "Des routines avec séances, exercices et séries prescrites : fourchettes de reps, RPE ou RIR cible, % du 1RM. Ou partez d'un split classique."
+      },
+      {
+        "title": "Échauffements et dégressives",
+        "text": "Chaque type de série est indiqué. Associez deux exercices en superset, et épinglez une note (siège, prise, consignes) sur un exercice."
+      },
+      {
+        "title": "Disques et repos",
+        "text": "Les disques à charger de chaque côté, et un minuteur de repos sur l'écran verrouillé qui vous prévient à la fin."
+      },
+      {
+        "title": "Records et e1RM",
+        "text": "Les nouveaux records repérés pendant la séance. Chaque exercice montre son e1RM, sa meilleure série et son volume dans le temps."
+      },
+      {
+        "title": "Import depuis Hevy ou Strong",
+        "text": "Récupérez votre historique et vos routines d'un coup, depuis leur export CSV."
+      },
+      {
+        "title": "En story",
+        "text": "Une carte de votre séance pour vos stories, avec les muscles travaillés en 3D et votre meilleure série."
+      },
+      {
+        "title": "Vos salles",
+        "text": "Enregistrez où vous vous êtes entraîné, depuis Plans, et filtrez l'historique par salle."
+      },
+      {
+        "title": "Un PDF pour votre coach",
+        "text": "Exportez tout votre historique, ou une séance, en PDF ou en CSV, et envoyez-le."
+      },
+      {
+        "title": "Apple Santé et widget",
+        "text": "Vos séances dans Apple Santé si vous le souhaitez, et un widget d'écran d'accueil avec votre prochaine séance."
+      }
+    ],
+    "shareEyebrow": "Partage",
+    "shareTitle": "Votre séance, en story.",
+    "shareText": "Partagez une séance en carte faite pour les stories Instagram : le corps en 3D avec les muscles travaillés, votre meilleure série et vos records. Sur fond transparent, pêche ou sombre.",
+    "shareAlt": "Corps en 3D vu de trois quarts, avec les pectoraux et les épaules en orange",
+    "shareCardTitle": "Upper A",
+    "shareCardStats": "18 séries · 52 min",
     "privacyTitle": "Votre carnet reste à vous.",
-    "privacyText": "Ni compte ni serveur. Vos séances restent sur votre iPhone. Ça marche hors ligne, et vous pouvez exporter en PDF ou CSV quand vous voulez.",
-    "privacyCta": "Rejoindre la bêta"
+    "privacyText": "Ni compte ni serveur. Vos séances restent sur votre iPhone. Ça marche hors ligne, dans n'importe quelle salle, et vous pouvez exporter en PDF ou CSV quand vous voulez.",
+    "privacyCta": "Rejoindre la bêta",
+    "launch": "Bientôt sur l'App Store, en janvier."
   },
   "support": {
     "eyebrow": "Aide",
     "title": "Comment pouvons-nous aider ?",
     "faq": [
+      {
+        "q": "Quand Pumpy arrive-t-il sur l'App Store ?",
+        "a": "En janvier 2027, gratuitement. D'ici là, vous pouvez rejoindre la bêta sur TestFlight."
+      },
       {
         "q": "Comment installer la bêta ?",
         "a": "Ouvrez le lien TestFlight sur votre iPhone, installez l'app TestFlight d'Apple si on vous le demande, puis touchez Accepter et Installer. Les nouvelles versions arrivent via TestFlight."
@@ -75,8 +150,12 @@
         "a": "Non. Pumpy n'a ni compte ni serveur. Ouvrez l'app et notez."
       },
       {
-        "q": "Comment marche la saisie à la voix ?",
-        "a": "Pendant une séance, touchez le micro et dites la série, par exemple « développé couché, 92,5 kilos, 5 reps ». Votre iPhone la transforme en texte sur l'appareil, en français ou en anglais. La voix est en bêta : vérifiez la série avant de la valider."
+        "q": "Puis-je récupérer mes séances de Hevy ou Strong ?",
+        "a": "Oui. Dans Hevy, ouvrez Réglages › Export & Import Data › Export Workouts. Dans Strong, ouvrez Réglages › Export Strong Data. Partagez le fichier CSV vers Pumpy : vos séances et vos routines arrivent, avec les séries, le RPE, les échauffements et les notes."
+      },
+      {
+        "q": "Mon coach peut-il voir mes séances ?",
+        "a": "Profil › Exporter crée un PDF de votre historique, ou d'une séance, à envoyer à votre coach. Il n'y a pas de compte coach : rien ne quitte votre iPhone sauf si vous l'envoyez."
       },
       {
         "q": "Puis-je utiliser des livres, ou le RIR au lieu du RPE ?",
@@ -117,20 +196,16 @@
         "text": "Tout ce que vous saisissez dans Pumpy (routines, séances, séries, charges, notes, 1RM et réglages) est enregistré uniquement sur votre iPhone. Pumpy n'a ni compte ni serveur, et nous ne recevons jamais vos données d'entraînement. La sauvegarde iCloud de votre iPhone peut les inclure, selon les conditions d'Apple."
       },
       {
-        "title": "Saisie à la voix",
-        "text": "Quand vous touchez le micro, votre iPhone transforme ce que vous dites en texte grâce à la reconnaissance vocale d'Apple sur l'appareil. Le son et le texte restent sur votre iPhone : Pumpy exige la reconnaissance sur l'appareil, et rien n'est envoyé, ni à nous ni aux serveurs d'Apple. Le micro n'est utilisé qu'entre votre toucher et le suivant (15 secondes au plus). Pumpy garde sur votre iPhone un journal de vos essais à la voix (ce qui a été entendu et ce qui a été noté) ; il n'en sort que si vous le partagez depuis le Profil."
-      },
-      {
         "title": "Salles et position",
         "text": "Si vous l'autorisez, Pumpy lit la position de votre iPhone quand l'app est ouverte, pour proposer la salle où vous êtes et lister les salles proches. La position elle-même n'est pas enregistrée. La recherche de salles et les salles proches viennent de Plans d'Apple, comme une recherche dans l'app Plans ; nous ne les recevons jamais. Les salles que vous enregistrez (nom, adresse et position sur la carte) restent sur votre iPhone avec vos séances. Une salle à la maison n'a ni adresse ni position. Vous pouvez couper la position à tout moment dans Réglages › Confidentialité › Service de localisation."
       },
       {
         "title": "Ce que vous choisissez de partager",
-        "text": "Quand vous exportez un fichier PDF ou CSV, il va seulement là où vous l'envoyez depuis la feuille de partage d'iOS."
+        "text": "Quand vous exportez un fichier PDF ou CSV, ou partagez l'image d'une séance, il va seulement là où vous l'envoyez : la feuille de partage d'iOS, le presse-papiers, ou Instagram Stories quand vous touchez ce bouton (Instagram reçoit alors l'image). L'image est créée sur votre iPhone."
       },
       {
         "title": "Apple Santé",
-        "text": "Si vous l'activez, Pumpy enregistre chaque séance terminée dans Apple Santé comme « Entraînement de force », et lit votre dernier poids de corps pour le remplir à la fin d'une séance. Tout se passe sur votre iPhone, via l'app Santé d'Apple, avec votre autorisation, que vous pouvez changer à tout moment dans Réglages › Santé. Nous ne recevons jamais vos données Santé, ne les utilisons jamais pour de la publicité et ne les partageons jamais."
+        "text": "Si vous l'activez, Pumpy enregistre chaque séance terminée dans Apple Santé comme « Entraînement de force », et lit votre poids, votre tour de taille et votre masse grasse : le dernier poids se remplit à la fin d'une séance, et les trois s'affichent dans la page Corps avec les mesures que vous notez. Tout se passe sur votre iPhone, via l'app Santé d'Apple, avec votre autorisation, que vous pouvez changer à tout moment dans Réglages › Santé. Nous ne recevons jamais vos données Santé, ne les utilisons jamais pour de la publicité et ne les partageons jamais."
       },
       {
         "title": "Rapports de plantage",

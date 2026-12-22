@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import logo from '../assets/brand/pump-logo.svg';
 import { otherLocale, pathTo, t, type Locale, type Page } from '../i18n';
-import { TESTFLIGHT_URL } from '../site';
+import { INSTAGRAM_URL, TESTFLIGHT_URL } from '../site';
 
 interface Props {
   locale: Locale;
@@ -21,6 +21,22 @@ const other = otherLocale(locale);
   <nav aria-label={s.nav.menu}>
     <a class="nav-link hide-sm" href={pathTo('support', locale)}>
       {s.nav.support}
+    </a>
+    <a class="nav-link nav-icon" href={INSTAGRAM_URL} rel="me noopener">
+      <svg
+        aria-hidden="true"
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+      </svg>
+      <span class="sr-only">{s.nav.instagram}</span>
     </a>
     <a class="nav-link" href={pathTo(page ?? 'home', other)} hreflang={other} lang={other}>
       <span aria-hidden="true">{s.otherLangShort}</span>

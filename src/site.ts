@@ -12,3 +12,5 @@ export const PRIVACY_UPDATED = '2026-12-17';
 
 export const TESTFLIGHT_URL = 'https://testflight.apple.com/join/TrayaeUg';
 export const APP_STORE_ID = '6847191180';
+// Instagram profile. Placeholder handle: it must match the account the owner registers.
+export const INSTAGRAM_URL = 'https://instagram.com/heypumpy';
