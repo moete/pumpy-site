@@ -4,9 +4,9 @@
   "otherLangShort": "FR",
   "meta": {
     "homeTitle": "Pumpy: the lifting log for iPhone",
-    "homeDescription": "Log a set in one tap, or just say it. Follow your routine, see every muscle you hit and watch your lifts climb. No account: everything stays on your iPhone.",
+    "homeDescription": "The training log for lifters who follow a coach's program. Log a set in one tap, see every exercise in 3D and watch your lifts climb. Free, offline, no account.",
     "supportTitle": "Support · Pumpy",
-    "supportDescription": "Help with Pumpy: installing the beta, voice logging, units, exporting and deleting your data.",
+    "supportDescription": "Help with Pumpy: getting it, importing from Hevy or Strong, units, exporting for your coach and deleting your data.",
     "privacyTitle": "Privacy policy · Pumpy",
     "privacyDescription": "Pumpy has no account and no server: your training log stays on your iPhone.",
     "notFoundTitle": "Page not found · Pumpy"
@@ -18,22 +18,24 @@
     "support": "Support",
     "beta": "Join the beta",
     "menu": "Main menu",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "instagram": "Pumpy on Instagram"
   },
   "footer": {
     "support": "Support",
     "privacy": "Privacy policy",
-    "rights": "© {year} {owner}"
+    "rights": "© {year} {owner}",
+    "instagram": "Instagram"
   },
   "home": {
     "eyebrow": "Lift with heart",
     "title": "Your training log. Nothing in the way.",
-    "lead": "Log a set in one tap, or just say it. Follow your routine and watch your lifts climb. No account: everything stays on your iPhone.",
+    "lead": "Follow your coach's routine, log every set in one tap and watch your lifts climb. Free, offline, no account: everything stays on your iPhone.",
     "cta": "Join the beta on TestFlight",
     "ctaNote": "Free · iPhone · English & French",
-    "heroAlt": "Pumpy during a workout: two sets done, last session's numbers, the rest timer and the voice button",
+    "heroAlt": "Pumpy during a workout: two warm-ups and the first set done, last session's numbers, a new record and the rest timer",
     "galleryTitle": "Made for the gym floor",
-    "galleryLead": "Big targets, last session's numbers already filled in, and a rest timer that starts by itself. Hands full? Say the set out loud.",
+    "galleryLead": "Big targets, last session's numbers already filled in, and a rest timer that starts by itself. Warm-up and drop sets are marked.",
     "gallery": [
       {
         "shot": "workout",
@@ -54,18 +56,91 @@
         "alt": "Records: latest records and the best estimated 1RM for each exercise"
       }
     ],
+    "demosEyebrow": "3D demos",
+    "demosTitle": "See every exercise, and the muscles it works.",
+    "demosText": "Each built-in exercise has a 3D demo with the working muscles in orange. Turn it to see any side, and read the steps and tips.",
+    "demos": [
+      {
+        "file": "barbell_back_squat",
+        "name": "Back squat"
+      },
+      {
+        "file": "barbell_bench_press",
+        "name": "Bench press"
+      },
+      {
+        "file": "barbell_deadlift",
+        "name": "Deadlift"
+      },
+      {
+        "file": "cable_bayesian_curl",
+        "name": "Bayesian curl"
+      }
+    ],
+    "demoAlt": "3D demo: {name}, with the working muscles in orange",
     "statsEyebrow": "Statistics",
     "statsTitle": "See every muscle you hit.",
-    "statsText": "Workouts, sets and volume for 7 days, 30 days or 3 months, and the muscles you trained on a 3D body. Spot what you skipped before it shows.",
+    "statsText": "Workouts, sets and volume for 7 days, 30 days or 3 months, and your week on a 3D body map: the muscles you trained, brighter the more sets they got.",
     "statsAlt": "Statistics: workouts, sets and volume, and the muscles trained on a 3D body",
+    "featuresTitle": "Everything a coached lifter needs",
+    "featuresLead": "All of it free, offline and in English and French.",
+    "features": [
+      {
+        "title": "Your coach's program",
+        "text": "Routines with sessions, exercises and prescribed sets: rep ranges, RPE or RIR targets, % of 1RM. Or start from a common split."
+      },
+      {
+        "title": "Warm-up and drop sets",
+        "text": "Each set type is marked. Pair two exercises as a superset, and pin a note (seat height, grip, cues) on any exercise."
+      },
+      {
+        "title": "Plates and rest",
+        "text": "The plates to load on each side, and a rest timer on the Lock Screen that tells you when rest is over."
+      },
+      {
+        "title": "Records and e1RM",
+        "text": "New records spotted as you log. Each exercise shows its e1RM, best set and volume over time."
+      },
+      {
+        "title": "Import from Hevy or Strong",
+        "text": "Bring your history and your routines in one go, from their CSV export."
+      },
+      {
+        "title": "Share to your Stories",
+        "text": "A story card of your workout, with the muscles you trained in 3D and your best set."
+      },
+      {
+        "title": "Your gyms",
+        "text": "Save where you trained, from Apple Maps, and filter your history by gym."
+      },
+      {
+        "title": "A PDF for your coach",
+        "text": "Export your whole history, or one workout, as a PDF or CSV file, and send it."
+      },
+      {
+        "title": "Apple Health and widget",
+        "text": "Workouts saved to Apple Health if you want, and a Home Screen widget with your next session."
+      }
+    ],
+    "shareEyebrow": "Share",
+    "shareTitle": "Your session, as a Story.",
+    "shareText": "Share a workout as a card made for Instagram Stories: the 3D body with the muscles you trained, your best set and your records. On a transparent, peach or dark background.",
+    "shareAlt": "3D body seen from three quarters, with the chest and shoulders lit in orange",
+    "shareCardTitle": "Upper A",
+    "shareCardStats": "18 sets · 52 min",
     "privacyTitle": "Your log stays yours.",
-    "privacyText": "No account and no server. Your workouts stay on your iPhone. It works offline, and you can export to PDF or CSV whenever you want.",
-    "privacyCta": "Join the beta"
+    "privacyText": "No account and no server. Your workouts stay on your iPhone. It works offline, in any gym, and you can export to PDF or CSV whenever you want.",
+    "privacyCta": "Join the beta",
+    "launch": "Coming to the App Store in January."
   },
   "support": {
     "eyebrow": "Support",
     "title": "How can we help?",
     "faq": [
+      {
+        "q": "When is Pumpy on the App Store?",
+        "a": "In January 2027, free. Until then, you can join the beta on TestFlight."
+      },
       {
         "q": "How do I install the beta?",
         "a": "Open the TestFlight link on your iPhone, install Apple's TestFlight app if asked, then tap Accept and Install. New versions arrive through TestFlight."
@@ -75,8 +150,12 @@
         "a": "No. Pumpy has no account and no server. Open it and start logging."
       },
       {
-        "q": "How does voice logging work?",
-        "a": "During a workout, tap the mic and say the set, for example \"bench press, 92.5 kilos, 5 reps\". Your iPhone turns it into text on the device, in English or French. Voice is in beta: check the set before you confirm it."
+        "q": "Can I bring my workouts from Hevy or Strong?",
+        "a": "Yes. In Hevy, open Settings › Export & Import Data › Export Workouts. In Strong, open Settings › Export Strong Data. Share the CSV file to Pumpy: your workouts and your routines come in, with sets, RPE, warm-ups and notes."
+      },
+      {
+        "q": "Can my coach see my workouts?",
+        "a": "Profile › Export makes a PDF of your history, or of one workout, to send to your coach. There is no coach account: nothing leaves your iPhone unless you send it."
       },
       {
         "q": "Can I use pounds, or RIR instead of RPE?",
@@ -117,20 +196,16 @@
         "text": "Everything you enter in Pumpy (routines, workouts, sets, weights, notes, 1RMs and settings) is stored only on your iPhone. Pumpy has no account and no server, and we never receive your training data. Your iPhone's own iCloud backup may include it, under Apple's terms."
       },
       {
-        "title": "Voice logging",
-        "text": "When you tap the mic, your iPhone turns what you say into text using Apple's on-device speech recognition. The audio and the text stay on your iPhone: Pumpy requires on-device recognition, and nothing is sent to us or to Apple's servers. The microphone is used only from your tap until you tap again (at most 15 seconds). Pumpy keeps a log of your voice attempts (what was heard and what was logged) on your iPhone; it leaves only if you share it from Profile."
-      },
-      {
         "title": "Gyms and location",
         "text": "If you allow it, Pumpy reads your iPhone's location while the app is open, to suggest the gym you are at and list gyms near you. The location itself is not stored. Gym searches and nearby gyms come from Apple Maps, like a search in the Maps app; we never receive them. The gyms you save (name, address and map position) stay on your iPhone with your workouts. A home gym has no address or position. You can turn location off at any time in Settings › Privacy › Location Services."
       },
       {
         "title": "What you choose to share",
-        "text": "When you export a PDF or CSV file, it goes only where you send it from the iOS share sheet."
+        "text": "When you export a PDF or CSV file, or share a workout picture, it goes only where you send it: the iOS share sheet, the clipboard, or Instagram Stories when you tap that button (Instagram then receives the picture). The picture is made on your iPhone."
       },
       {
         "title": "Apple Health",
-        "text": "If you turn it on, Pumpy saves each finished workout to Apple Health as Strength Training, and reads your latest body weight to fill it in when you finish a workout. This happens on your iPhone, through Apple's Health app, with your permission, which you can change at any time in Settings › Health. We never receive Health data, never use it for advertising, and never share it."
+        "text": "If you turn it on, Pumpy saves each finished workout to Apple Health as Strength Training, and reads your body weight, waist and body fat: the latest weight fills in when you finish a workout, and all three show on the Body page next to the measurements you type. This happens on your iPhone, through Apple's Health app, with your permission, which you can change at any time in Settings › Health. We never receive Health data, never use it for advertising, and never share it."
       },
       {
         "title": "Crash reports",
