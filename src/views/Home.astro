@@ -6,7 +6,7 @@ import logo from '../assets/brand/pump-logo.svg';
 import body from '../assets/share/body-upper.webp';
 import { fill, t, type Locale } from '../i18n';
 import { screen, type Shot } from '../screens';
-import { APP_STORE_URL, TESTFLIGHT_URL } from '../site';
+import { APP_STORE_URL } from '../site';
 
 interface Props {
   locale: Locale;
@@ -25,12 +25,8 @@ const sizes = '(max-width: 600px) 80vw, 340px';
       <p class="lead">{h.lead}</p>
       <p class="launch">{h.launch}</p>
       <div class="cta-row" id="get">
-        {/* The beta button goes away once the App Store has Pumpy in the EU. See README › EU launch. */}
         <a class="pill pill-accent pill-lg" href={APP_STORE_URL}>
           {h.cta}
-        </a>
-        <a class="pill pill-ink pill-lg" href={TESTFLIGHT_URL}>
-          {h.ctaBeta}
         </a>
         <span class="note">{h.ctaNote}</span>
       </div>
