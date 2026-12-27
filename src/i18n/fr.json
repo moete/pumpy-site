@@ -32,7 +32,6 @@
     "title": "Votre carnet de muscu. Rien de plus.",
     "lead": "Suivez la routine de votre coach, notez chaque série d'un toucher et regardez vos charges monter. Gratuit, hors ligne, sans compte : tout reste sur votre iPhone.",
     "cta": "Télécharger sur l'App Store",
-    "ctaBeta": "En France et dans l'UE : la bêta",
     "ctaNote": "Gratuit · iPhone · français et anglais",
     "heroAlt": "Pumpy pendant une séance : deux échauffements et la première série faits, les chiffres de la dernière séance, un nouveau record et le minuteur de repos",
     "galleryTitle": "Pensé pour la salle",
@@ -132,7 +131,7 @@
     "privacyTitle": "Votre carnet reste à vous.",
     "privacyText": "Ni compte ni serveur. Vos séances restent sur votre iPhone. Ça marche hors ligne, dans n'importe quelle salle, et vous pouvez exporter en PDF ou CSV quand vous voulez.",
     "privacyCta": "Télécharger",
-    "launch": "Déjà sur l'App Store. En France et dans l'Union européenne, passez par la bêta TestFlight pour l'instant."
+    "launch": "Disponible sur l'App Store."
   },
   "support": {
     "eyebrow": "Aide",
@@ -140,7 +139,7 @@
     "faq": [
       {
         "q": "Où trouver Pumpy ?",
-        "a": "Sur l'App Store, gratuitement. Il n'y est pas encore disponible en France ni dans le reste de l'Union européenne : en attendant, installez la bêta avec TestFlight."
+        "a": "Sur l'App Store, gratuitement."
       },
       {
         "q": "Comment installer la bêta ?",

@@ -32,7 +32,6 @@
     "title": "Your training log. Nothing in the way.",
     "lead": "Follow your coach's routine, log every set in one tap and watch your lifts climb. Free, offline, no account: everything stays on your iPhone.",
     "cta": "Get it on the App Store",
-    "ctaBeta": "In the EU: join the beta",
     "ctaNote": "Free · iPhone · English & French",
     "heroAlt": "Pumpy during a workout: two warm-ups and the first set done, last session's numbers, a new record and the rest timer",
     "galleryTitle": "Made for the gym floor",
@@ -132,7 +131,7 @@
     "privacyTitle": "Your log stays yours.",
     "privacyText": "No account and no server. Your workouts stay on your iPhone. It works offline, in any gym, and you can export to PDF or CSV whenever you want.",
     "privacyCta": "Get the app",
-    "launch": "On the App Store now. In the European Union, use the TestFlight beta for now."
+    "launch": "On the App Store now."
   },
   "support": {
     "eyebrow": "Support",
@@ -140,7 +139,7 @@
     "faq": [
       {
         "q": "Where can I get Pumpy?",
-        "a": "On the App Store, free. It isn't available there in the European Union yet: until it is, install the beta with TestFlight."
+        "a": "On the App Store, free."
       },
       {
         "q": "How do I install the beta?",
