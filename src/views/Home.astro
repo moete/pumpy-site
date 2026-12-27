@@ -6,7 +6,7 @@ import logo from '../assets/brand/pump-logo.svg';
 import body from '../assets/share/body-upper.webp';
 import { fill, t, type Locale } from '../i18n';
 import { screen, type Shot } from '../screens';
-import { TESTFLIGHT_URL } from '../site';
+import { APP_STORE_URL, TESTFLIGHT_URL } from '../site';
 
 interface Props {
   locale: Locale;
@@ -24,14 +24,13 @@ const sizes = '(max-width: 600px) 80vw, 340px';
       <h1 class="h1">{h.title}</h1>
       <p class="lead">{h.lead}</p>
       <p class="launch">{h.launch}</p>
-      <div class="cta-row">
-        {/*
-            App Store release: put the official "Download on the App Store" badge here, linking to
-            https://apps.apple.com/app/id${APP_STORE_ID} (src/site.ts), and drop the "launch" line
-            above. Keep or remove the TestFlight button below. See README › Launch day.
-          */}
-        <a class="pill pill-accent pill-lg" href={TESTFLIGHT_URL}>
+      <div class="cta-row" id="get">
+        {/* The beta button goes away once the App Store has Pumpy in the EU. See README › EU launch. */}
+        <a class="pill pill-accent pill-lg" href={APP_STORE_URL}>
           {h.cta}
+        </a>
+        <a class="pill pill-ink pill-lg" href={TESTFLIGHT_URL}>
+          {h.ctaBeta}
         </a>
         <span class="note">{h.ctaNote}</span>
       </div>
@@ -169,7 +168,7 @@ const sizes = '(max-width: 600px) 80vw, 340px';
         <h2 class="h3">{h.privacyTitle}</h2>
         <p class="text">{h.privacyText}</p>
       </div>
-      <a class="pill pill-accent" href={TESTFLIGHT_URL}>
+      <a class="pill pill-accent" href="#get">
         {h.privacyCta}
       </a>
     </div>

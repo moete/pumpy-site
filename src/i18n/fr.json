@@ -16,7 +16,7 @@
     "features": "Fonctions",
     "statistics": "Statistiques",
     "support": "Aide",
-    "beta": "Rejoindre la bêta",
+    "get": "Télécharger",
     "menu": "Menu principal",
     "skip": "Aller au contenu",
     "instagram": "Pumpy sur Instagram"
@@ -31,7 +31,8 @@
     "eyebrow": "Lift with heart",
     "title": "Votre carnet de muscu. Rien de plus.",
     "lead": "Suivez la routine de votre coach, notez chaque série d'un toucher et regardez vos charges monter. Gratuit, hors ligne, sans compte : tout reste sur votre iPhone.",
-    "cta": "Rejoindre la bêta sur TestFlight",
+    "cta": "Télécharger sur l'App Store",
+    "ctaBeta": "En France et dans l'UE : la bêta",
     "ctaNote": "Gratuit · iPhone · français et anglais",
     "heroAlt": "Pumpy pendant une séance : deux échauffements et la première série faits, les chiffres de la dernière séance, un nouveau record et le minuteur de repos",
     "galleryTitle": "Pensé pour la salle",
@@ -130,16 +131,16 @@
     "shareCardStats": "18 séries · 52 min",
     "privacyTitle": "Votre carnet reste à vous.",
     "privacyText": "Ni compte ni serveur. Vos séances restent sur votre iPhone. Ça marche hors ligne, dans n'importe quelle salle, et vous pouvez exporter en PDF ou CSV quand vous voulez.",
-    "privacyCta": "Rejoindre la bêta",
-    "launch": "Bientôt sur l'App Store, en janvier."
+    "privacyCta": "Télécharger",
+    "launch": "Déjà sur l'App Store. En France et dans l'Union européenne, passez par la bêta TestFlight pour l'instant."
   },
   "support": {
     "eyebrow": "Aide",
     "title": "Comment pouvons-nous aider ?",
     "faq": [
       {
-        "q": "Quand Pumpy arrive-t-il sur l'App Store ?",
-        "a": "En janvier 2027, gratuitement. D'ici là, vous pouvez rejoindre la bêta sur TestFlight."
+        "q": "Où trouver Pumpy ?",
+        "a": "Sur l'App Store, gratuitement. Il n'y est pas encore disponible en France ni dans le reste de l'Union européenne : en attendant, installez la bêta avec TestFlight."
       },
       {
         "q": "Comment installer la bêta ?",

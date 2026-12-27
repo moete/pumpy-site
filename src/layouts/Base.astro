@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { pathTo, t, type Locale, type Page } from '../i18n';
+import { APP_STORE_ID } from '../site';
 
 interface Props {
   locale: Locale;
@@ -35,6 +36,8 @@ const og = new URL('/og.png', site);
     {page && <link rel="alternate" hreflang="x-default" href={new URL(pathTo(page, 'en'), site)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {/* Safari on iPhone offers the app, where the store has it. */}
+    <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />
     <meta name="theme-color" content="#FDF1EC" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Pumpy" />
