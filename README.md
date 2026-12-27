@@ -28,7 +28,9 @@ The site is the Worker **`pumpy-site`**, connected to this repo (Workers & Pages
 - Free address, still working: `https://pumpy-site.moetez-bkr.workers.dev`.
 - Email: `support@heypumpy.com` (Google). Its MX and TXT records must stay in the domain's DNS.
 
-## Launch day (App Store)
+## EU launch
 
-- Replace the TestFlight buttons with the App Store badge (the marked spot in `src/views/Home.astro`), and drop the "Coming to the App Store in January" line (`home.launch`) and the first Support question.
-- Add the Smart App Banner to `src/layouts/Base.astro`: `<meta name="apple-itunes-app" content="app-id=6847191180" />`.
+Pumpy is on the App Store outside the European Union. Once it is available in France and the rest of the EU:
+
+- remove the beta button in `src/views/Home.astro` (`home.ctaBeta`) and the EU sentence of `home.launch`;
+- update the first Support question, and the one about installing the beta.

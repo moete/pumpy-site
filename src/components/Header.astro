@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import logo from '../assets/brand/pump-logo.svg';
 import { otherLocale, pathTo, t, type Locale, type Page } from '../i18n';
-import { INSTAGRAM_URL, TESTFLIGHT_URL } from '../site';
+import { INSTAGRAM_URL } from '../site';
 
 interface Props {
   locale: Locale;
@@ -42,8 +42,8 @@ const other = otherLocale(locale);
       <span aria-hidden="true">{s.otherLangShort}</span>
       <span class="sr-only">{s.otherLang}</span>
     </a>
-    <a class="pill pill-ink" href={TESTFLIGHT_URL}>
-      {s.nav.beta}
+    <a class="pill pill-ink" href={`${pathTo('home', locale)}#get`}>
+      {s.nav.get}
     </a>
   </nav>
 </header>
